@@ -1,0 +1,1062 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: url('_images/image5.jpg') center/cover no-repeat fixed;
+  color: #2b2b2b;
+  font-family: "Poppins", sans-serif;
+}
+
+
+/* WRAPPER */
+#wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    padding: 1rem 2rem;
+    color: gold;
+    flex-wrap: wrap;
+    border-bottom: 3px solid gold;
+    /* elegant brown accent */
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: auto;
+    height: auto;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.brand-text h1 {
+    font-size: 1.6rem;
+    color: rgb(235, 234, 231);
+}
+
+.brand-text h3 {
+    font-size: 0.9rem;
+    color: #9acb6b;
+    /* soft green */
+}
+
+/* NAV LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: gold;
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #9acb6b;
+    border-bottom: 2px solid #9acb6b;
+}
+
+.nav-links .active {
+    border-bottom: 2px solid gold;
+}
+
+/* HERO SECTION */
+.home-content {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.home-content h2 {
+    font-size: 2rem;
+    color: white;
+    position: relative;
+    padding-left: 30px;
+    border-bottom: solid medium #f3c704;
+    padding-bottom: 15px;
+    margin: 0%;
+}
+
+.home-content h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    border-radius: 2px;
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.hero-img {
+    width: 90%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    border: 3px solid gold;
+}
+
+.hero-section p {
+    max-width: 800px;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: white;
+    text-align: justify;
+}
+
+/* --- FOOTER STYLES --- */
+.footer {
+  background-color: black;
+  color: gold;
+  padding: 2rem 1rem;
+  text-align: center;
+  border-top: 3px solid gold; /* brown accent */
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  justify-content: center; /* centers links horizontally */
+  gap: 2rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: gold;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #9acb6b; /* green accent */
+}
+
+.footer p {
+  font-size: 0.9rem;
+  color: #d4af37; /* soft gold tone */
+}
+/* --- ABOUT PAGE --- */
+.about-page {
+  padding: 3rem 1rem;
+  color:white;
+}
+
+/* Main heading with gold border */
+.about-page h2 {
+  text-align: center;
+  color: white ;
+  font-size: 2.2rem;
+  margin: 2rem 0;
+  padding-bottom: 1rem;
+  border-bottom: 4px solid gold;
+  width: 100%;
+}
+
+
+/* Layout */
+.about-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Text styling */
+.about-text {
+  flex: 1 1 60%;
+}
+
+.about-text h3 {
+  color: gold;
+  margin-top: 1.5rem;
+}
+
+.about-text p {
+  margin-top: 0.5rem;
+  line-height: 1.6;
+}
+
+.values-list {
+  margin-top: 0.5rem;
+  padding-left: 1.5rem;
+  line-height: 1.6;
+}
+
+/* --- HOMEPAGE CENTERED LAYOUT --- */
+main {
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* --- FADE-IN ANIMATION --- */
+.fade-element {
+  display: inline-block; /* Keeps alignment centered with text-align */
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-element.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- HERO IMAGE STYLING --- */
+.hero-image {
+  display: block;
+  margin: 2rem auto;
+  width: 700px;
+  height: 550px;
+  border: 3px solid gold;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* --- PARAGRAPH TEXT --- */
+main p {
+  line-height: 1.7;
+  font-size: 1.1rem;
+  color: white;
+  margin-top: 1.5rem;
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+main {
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.fade-element {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-element.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-image {
+  display: block;
+  margin: 2rem auto;
+  width: 700px;
+  height: 550px;
+  border: 3px solid gold;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+main p {
+  line-height: 1.7;
+  font-size: 1.1rem;
+  color: white;
+  margin-top: 1.5rem;
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* --- WELCOME HEADING WITH FULL BORDER --- */
+.home-heading {
+  font-size: 2rem;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 4px solid gold;
+  width: 100%;
+  display: block;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.home-heading.fade-element.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* --- ABOUT PAGE STYLING --- */
+.about-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #1a1a1a, #2e2a1f, #305930);
+  color: #f5f5f5;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* --- MAIN HEADING --- */
+.about-heading {
+  font-size: 2.3rem;
+  color: gold;
+  margin-bottom: 2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 4px solid gold;
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+/* Animate gold underline */
+.about-heading::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 4px;
+  background: gold;
+  transition: width 1s ease, left 1s ease;
+}
+
+.about-heading.fade-element.visible::after {
+  width: 100%;
+  left: 0;
+}
+
+/* --- SECTION STYLING --- */
+.about-section {
+  margin-bottom: 2.5rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+   background: 0.3s ease;
+}
+
+/* Hover interactivity */
+.about-section:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(218, 165, 32, 0.3);
+  background: rgba(218, 165, 32, 0.1);
+}
+
+/* Headings inside sections */
+.about-section h3 {
+  color: gold;
+  margin-bottom: 0.8rem;
+}
+
+/* Paragraphs and list */
+.about-section p, .about-section li {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #eee;
+}
+
+.about-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-section li::before {
+  content: "• ";
+  color: gold;
+}
+
+/* Fade animation */
+.fade-element {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-element.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Six-Month Courses Page Styling */
+.intro {
+  text-align: center;
+  padding: 40px 20px;
+  color: black;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  border-bottom: 3px solid gold;
+  display: inline-block;
+  padding-bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 40px;
+  text-align: center;
+}
+
+.course-card {
+  background-color: #fff;
+  border: 2px solid #d9b166;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.btn {
+  display: inline-block;
+  background-color: white;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #cfae42;
+}
+
+/* Fade-in Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- SIX-MONTH COURSES PAGE --- */
+.intro {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  border-bottom: 3px solid gold;
+  display: inline-block;
+  padding-bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.courses {
+  display: grid;
+  grid-template-columns:auto;
+  gap: 30px;
+  padding: 40px;
+  text-align: center;
+}
+
+.course-card {
+  background-color: rgb(88, 138, 63) ;
+  border: 2px solid thick gold;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.btn {
+  display: inline-block;
+  background-color: rgb(10, 54, 10);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #cfae42;
+}
+
+/* --- FADE-IN ANIMATION --- */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- BOTTOM NAVIGATION BAR --- */
+.bottom-navbar {
+  background-color: #000;
+  padding: 15px 0;
+  border-top: 3px solid gold;
+  text-align: center;
+}
+
+.bottom-navbar .nav-links {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.bottom-navbar .nav-links li {
+  display: inline-block;
+}
+
+
+.bottom-navbar .nav-links a:hover {
+  color: green;
+}
+
+.bottom-navbar .nav-links a.active {
+  border-bottom: 2px solid green;
+}
+/* --- COURSE PAGE STYLING --- */
+.course-hero {
+  text-align: center;
+  background: linear-gradient(135deg, #1a1a1a, #2e2a1f, #305930);
+  color: gold;
+  padding: 3rem 2rem;
+  border-radius: 10px;
+  margin: 2rem auto;
+  max-width: 900px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.course-hero h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.course-hero p {
+  color: #f0f0f0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.course-details,
+.course-objectives {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.course-details h3,
+.course-objectives h3 {
+  color: #1b4d3e;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  border-bottom: 2px solid gold;
+  padding-bottom: 0.5rem;
+}
+
+.course-details p {
+  color: #222;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.course-details ul,
+.course-objectives ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.course-details li,
+.course-objectives li {
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+  color: #333;
+}
+
+.course-details li::before,
+.course-objectives li::before {
+  content: "• ";
+  color: gold;
+}
+
+.course-details a {
+  color: #1b4d3e;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.course-details a:hover {
+  color: gold;
+}
+
+/* --- FADE-IN ANIMATION --- */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.logo:hover {
+  filter: drop-shadow(0 0 6px gold);
+  transition: filter 0.3s ease;
+}
+.results {
+  background-color: #1b4d3e; /* deep green background */
+  color: black; /* make text visible */
+  border: 2px solid gold;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  text-align: center;
+  display: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  transition: all 0.4s ease;
+}
+
+/* --- FIXED RESULTS STYLING (FORCE APPLIED) --- */
+#results.results {
+  background-color: #1b4d3e !important; /* dark green background */
+  color: #ffffff !important; /* white text */
+  border: 2px solid gold !important;
+  border-radius: 10px !important;
+  padding: 1.5rem !important;
+  margin-top: 2rem !important;
+  text-align: center !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5) !important;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+#results h3 {
+  color: white !important;
+}
+
+
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+  }
+
+  .about-image {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-image img {
+    width: 100%;
+  }
+}
+/* --- FEES PAGE STYLING --- */
+.fees-form {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.fees-form h3 {
+  color: #1b4d3e;
+  border-bottom: 2px solid gold;
+  padding-bottom: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.fees-form label {
+  display: block;
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.fees-form input[type="text"],
+.fees-form input[type="tel"],
+.fees-form input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 5px;
+  font-size: 1rem;
+}
+
+.course-list {
+  margin-top: 1rem;
+}
+
+.results {
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  display: none;
+  text-align: center;
+}
+
+#totalFee {
+  color: gold;
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+#printQuote {
+  background-color: gold;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 1rem;
+}
+
+#printQuote:hover {
+  background-color: #1b4d3e;
+  color: white;
+}
+/* --- CONTACT US PAGE STYLING --- */
+.contact-section {
+  position: relative;
+  background: url('_images/img4.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  color: white;
+}
+
+.contact-overlay {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 3rem;
+  border-radius: 15px;
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+  border: 2px solid gold;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.contact-overlay h2 {
+  color: gold;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.contact-overlay p {
+  color: #fff;
+  margin-bottom: 1.2rem;
+}
+
+.contact-info a {
+  color: gold;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.map-container {
+  margin-top: 2rem;
+  border: 2px solid gold;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.contact-form {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: gold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid gold;
+  border-radius: 8px;
+  background-color: rgba(255,255,255,0.1);
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #ccc;
+}
+
+.contact-form .btn {
+  background-color: gold;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form .btn:hover {
+  background-color: #1b4d3e;
+  color: white;
+}
+
+/* --- BOTTOM NAVBAR STYLING --- */
+.bottom-navbar {
+  background-color: black;
+  padding: 1rem 0;
+  text-align: center;
+  border-top: 2px solid gold;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.bottom-navbar .nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bottom-navbar .nav-links li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+.bottom-navbar .nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.bottom-navbar .nav-links a:hover {
+  color: gold;
+  transform: scale(1.1);
+}
+
+.bottom-navbar .nav-links a.active {
+  color: gold;
+  border-bottom: 2px solid gold;
+  padding-bottom: 3px;
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* --- COURSE INFO CONTAINERS --- */
+.course-box {
+  background-color: rgba(255, 255, 255, 0.08); /* soft transparent white */
+  color: #fff; /* white readable text */
+  border: 2px solid gold;
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-box:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.6);
+}
+
+.course-box h3 {
+  color: gold;
+  border-bottom: 2px solid gold;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+
+
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 0.8rem;
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .hero-img {
+        width: 100%;
+    }
+
+    .brand-text h1 {
+        font-size: 1.3rem;
+    }
+}.reviews {
+  background-color: #f8f8f8;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.reviews h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.review-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.review-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.review-card p {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.review-card h4 {
+  color: #2a7a3a;
+  font-weight: bold;
+}
+
+/* Keep your fade animation */
+.fade-element {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-element.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Fees | Empowering The Nation</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- 🟢 HEADER -->
+        <header>
+            <nav class="navbar">
+                <div class="logo-container">
+                    <img src="_images/empowering_the_mation.logo.png" alt="Empowering The Nation" class="logo" />
+                    <div class="brand-text">
+                        <h1>Empowering The Nation</h1>
+                        <h3>Prepare for your Tomorrow, Today</h3>
+                    </div>
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about_us.html">About Us</a></li>
+                    <li><a href="sixmonth.html">Six-Month Courses</a></li>
+                    <li><a href="sixweek.html">Six-Week Courses</a></li>
+                    <li><a href="fees.html" class="active">Calculate Fees</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- 🟢 MAIN CONTENT -->
+        <main class="fade-in">
+            <section class="intro">
+                <h2>Calculate Your Total Fees</h2>
+                <p>
+                    Select your courses below to get an estimated total cost including any discounts and VAT.
+                    Complete your details, and we’ll contact you to confirm your registration.
+                </p>
+            </section>
+
+            <form id="feesForm" class="fees-form fade-in">
+                <h3>Customer Details</h3>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" required />
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" required />
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" required />
+
+                <h3>Six-Month Courses</h3>
+                <div class="course-list">
+                    <label><input type="checkbox" name="course" value="1500"> First Aid – R1500</label>
+                    <label><input type="checkbox" name="course" value="1500"> Sewing – R1500</label>
+                    <label><input type="checkbox" name="course" value="1500"> Landscaping – R1500</label>
+                    <label><input type="checkbox" name="course" value="1500"> Life Skills – R1500</label>
+                </div>
+
+                <h3>Six-Week Courses</h3>
+                <div class="course-list">
+                    <label><input type="checkbox" name="course" value="750"> Child Minding – R750</label>
+                    <label><input type="checkbox" name="course" value="750"> Cooking – R750</label>
+                    <label><input type="checkbox" name="course" value="750"> Garden Maintenance – R750</label>
+                </div>
+
+                <button type="button" id="calculateBtn" class="btn">Calculate Total</button>
+
+                <div id="results" class="results fade-in">
+                    <h3>Quotation Summary</h3>
+                    <p id="selectedCourses"></p>
+                    <p id="discountInfo"></p>
+                    <p id="vatInfo"></p>
+                    <h4 id="totalFee"></h4>
+                    <button type="button" id="printQuote" class="btn">Print / Save Quote</button>
+                </div>
+                <!-- Message box for form feedback -->
+                <div id="formMessages" class="form-messages"></div>
+
+
+            </form>
+        </main>
+
+        <!-- 🟢 BOTTOM NAVIGATION -->
+        <nav class="bottom-navbar fade-in">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="sixmonth.html">Six-Month Courses</a></li>
+                <li><a href="sixweek.html">Six-Week Courses</a></li>
+                <li><a href="fees.html" class="active">Calculate Fees</a></li>
+                <li><a href="contact_us.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <!-- 🟢 FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2025 Empowering The Nation | All Rights Reserved</p>
+        </footer>
+    </div>
+</body>
+
+</html>

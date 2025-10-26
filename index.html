@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empowering The Nation</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div id="wrapper">
+    <header class="navbar">
+      <div class="logo-container">
+        <img src="_images/empowering_the_mation.logo.png" alt="Empowering The Nation" class="logo">
+        <div class="brand-text">
+          <h1>Empowering The Nation</h1>
+          <h3>Prepare for your Tomorrow, Today</h3>
+        </div>
+      </div>
+
+      <nav id="toplinks">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about_us.html">About Us</a></li>
+          <li><a href="sixmonth.html">Six Month Courses</a></li>
+          <li><a href="sixweek.html">Six Week Courses</a></li>
+          <li><a href="fees.html">Calculate Fees</a></li>
+          <li><a href="contact_us.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div>
+      <main>
+        <h3 class="fade-element home-heading">Welcome To Empowering The Nation</h3>
+        <img src="_images/home6.jpg" alt="heroimage" class="fade-element hero-image">
+        <p class="fade-element">
+          Precious Radebe launched a training initiative aimed at empowering domestic workers and gardeners with
+          valuable skills. Inspired by her parents and older relatives who never had the opportunity to pursue
+          formal education or professional development, she created this school to uplift others in similar
+          circumstances
+          within her community. The program enhances the employability of participants, allowing them to command
+          higher wages and even start their own small businesses. Many employers also appreciate having skilled
+          workers who can offer a broader range of services in their homes.
+        </p>
+        <!-- Reviews Section -->
+<section class="reviews fade-element">
+  <h2>What Our Students Say</h2>
+  <div class="review-container">
+    <div class="review-card">
+      <p>“Empowering The Nation gave me the skills to start my own catering business!”</p>
+      <h4>- Thandi M.</h4>
+    </div>
+    <div class="review-card">
+      <p>“The trainers were patient and encouraging. I learned so much.”</p>
+      <h4>- Sipho K.</h4>
+    </div>
+    <div class="review-card">
+      <p>“Thanks to the gardening course, I was able to find a steady job!”</p>
+      <h4>- Lerato D.</h4>
+    </div>
+  </div>
+</section>
+      </main>
+      </main>
+
+      <nav class="bottom-navbar fade-in">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about_us.html">About Us</a></li>
+          <li><a href="sixmonth.html">Six-Month Courses</a></li>
+          <li><a href="sixweek.html">Six-Week Courses</a></li>
+          <li><a href="fees.html">Calculate Fees</a></li>
+          <li><a href="contact_us.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <footer class="footer">
+        <p>&copy; 2025 Empowering The Nation | All Rights Reserved</p>
+      </footer>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", () => {
+          // Select all elements you want to animate on scroll
+          const fadeElements = document.querySelectorAll(".fade-element");
+
+          // Create an IntersectionObserver
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+              }
+            });
+          }, { threshold: 0.3 });
+
+          // Observe each fade element
+          fadeElements.forEach(el => observer.observe(el));
+        });
+      </script>
+
+
+</body>
+
+</html>

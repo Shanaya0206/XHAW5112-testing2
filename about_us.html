@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Empowering The Nation</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- HEADER / NAVBAR -->
+        <header class="navbar">
+            <div class="logo-container">
+                <img src="_images/empowering_the_mation.logo.png" alt="Empowering The Nation" class="logo">
+                <div class="brand-text">
+                    <h1>Empowering The Nation</h1>
+                    <h3>Prepare for your Tomorrow, Today</h3>
+                </div>
+            </div>
+
+            <nav id="toplinks">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about_us.html" class="active">About Us</a></li>
+                    <li><a href="sixmonth.html">Six Month Courses</a></li>
+                    <li><a href="sixweek.html">Six Week Courses</a></li>
+                    <li><a href="fees.html">Calculate Fees</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="about-page">
+            <h2 class="about-heading fade-element">About Us – Empowering The Nation</h2>
+
+            <section class="fade-element about-section">
+                <h3>Our Story</h3>
+                <p>Founded in 2022 by Precious Radebe, Empowering the Nation was created with a clear purpose: to uplift
+                    and transform the lives of domestic workers and gardeners through accessible, practical, and
+                    marketable skills training. Since then, hundreds of individuals have completed our six-month
+                    Learnerships and six-week Short Skills Training Programmes, gaining the confidence and expertise to
+                    increase their earning potential and secure better opportunities.</p>
+            </section>
+
+            <section class="fade-element about-section">
+                <h3>Our Mission</h3>
+                <p>Our mission is to empower domestic workers and gardeners with the skills, knowledge, and confidence
+                    they need to thrive in today’s world. By providing affordable, high-quality training programmes, we
+                    aim to create opportunities for personal growth, professional advancement, and economic
+                    independence.</p>
+            </section>
+
+            <section class="fade-element about-section">
+                <h3>Our Vision</h3>
+                <p>Our vision is to build a future where every domestic worker and gardener in South Africa has access
+                    to skills development that enhances their dignity, employability, and earning power. We aspire to be
+                    a leading force in workforce empowerment, bridging the gap between untapped potential and meaningful
+                    opportunity.</p>
+            </section>
+
+            <section class="fade-element about-section">
+                <h3>What We Value</h3>
+                <ul>
+                    <li>Empowerment through Education – equipping individuals with practical, life-changing skills.</li>
+                    <li>Accessibility & Inclusion – ensuring training is available to those who need it most.</li>
+                    <li>Professional Growth – helping workers become more marketable and employers more confident.</li>
+                    <li>Community Impact – creating a ripple effect of upliftment for families and communities.</li>
+                </ul>
+            </section>
+        </main>
+        </main>
+
+        <nav class="bottom-navbar fade-in">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html" class="active">About Us</a></li>
+                <li><a href="sixmonth.html">Six-Month Courses</a></li>
+                <li><a href="sixweek.html">Six-Week Courses</a></li>
+                <li><a href="fees.html">Calculate Fees</a></li>
+                <li><a href="contact_us.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <footer class="footer">
+            <p>&copy; 2025 Empowering The Nation | All Rights Reserved</p>
+        </footer>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const fadeElements = document.querySelectorAll(".fade-element");
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+
+</body>
+
+</html>
